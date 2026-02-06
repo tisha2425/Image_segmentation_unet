@@ -52,9 +52,3 @@ It uses the Oxford IIIT Pet Dataset.
 ```bash
 pip install tensorflow numpy matplotlib opencv-python kagglehub
 
-**## Use Cases**
-
-- Medical image segmentation.
-- Object segmentation in computer vision.
-- Academic learning for CNN and U-Net.
-- Portfolio project for deep learning roles.
